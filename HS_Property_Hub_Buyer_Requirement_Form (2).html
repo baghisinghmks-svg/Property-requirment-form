@@ -1,0 +1,147 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#171717">
+<title>HS Property Hub | Buyer Requirement Form</title>
+<style>
+:root{--gold:#d7b56d;--ink:#171717;--muted:#666;--line:#e5e5e5}
+*{box-sizing:border-box}
+body{margin:0;background:#f4f4f2;color:#202020;font-family:Arial,Helvetica,sans-serif}
+.wrap{max-width:650px;margin:24px auto;padding:0 14px 28px}
+header{background:var(--ink);color:#fff;padding:25px 20px;border-radius:16px 16px 0 0;text-align:center}
+.brand{color:var(--gold);font-size:25px;font-weight:800;letter-spacing:1px}
+header p{margin:8px 0 0;color:#e6e6e6;font-size:14px}
+main{background:#fff;padding:22px 20px 24px;border-radius:0 0 16px 16px;box-shadow:0 8px 28px #0000000d}
+.intro{font-size:14px;color:var(--muted);line-height:1.5;margin:0 0 20px}
+h2{font-size:16px;margin:22px 0 12px;padding-bottom:8px;border-bottom:1px solid var(--line)}
+label{display:block;font-size:13px;font-weight:700;margin:14px 0 6px}
+input,select,textarea{width:100%;padding:12px 12px;border:1px solid #d5d5d5;border-radius:9px;background:#fff;font-size:16px;color:#222}
+input:focus,select:focus,textarea:focus{outline:2px solid #d7b56d66;border-color:#b18b3e}
+textarea{min-height:88px;resize:vertical}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:0 12px}
+small{display:block;color:var(--muted);font-size:12px;margin-top:5px;font-weight:400}
+button{width:100%;margin-top:24px;border:0;border-radius:10px;background:#168a46;color:white;padding:15px;font-size:16px;font-weight:700;cursor:pointer}
+button:active{transform:scale(.99)}
+.note{font-size:12px;color:var(--muted);line-height:1.5;text-align:center;margin:13px 4px 0}
+.required{color:#b42318}
+@media(max-width:480px){.grid{grid-template-columns:1fr}.wrap{margin:12px auto}main{padding:18px 16px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+  <div class="brand">HS PROPERTY HUB</div>
+  <p>BUYER PROPERTY REQUIREMENT FORM</p>
+  <p>Sri Muktsar Sahib &amp; Nearby Areas</p>
+</header>
+<main>
+  <p class="intro">Please share your property requirement. After submitting, WhatsApp will open with your answers ready to send to our property team.</p>
+  <form id="buyerForm">
+    <h2>1. Buyer Details</h2>
+    <label for="name">Full Name <span class="required">*</span></label>
+    <input id="name" name="name" required placeholder="Enter your full name">
+    <div class="grid">
+      <div>
+        <label for="phone">Mobile Number <span class="required">*</span></label>
+        <input id="phone" name="phone" type="tel" inputmode="numeric" pattern="[0-9+\-\s]{10,15}" required placeholder="Your contact number">
+      </div>
+      <div>
+        <label for="contact">Preferred Contact</label>
+        <select id="contact" name="contact"><option>WhatsApp</option><option>Phone Call</option><option>Either</option></select>
+      </div>
+    </div>
+
+    <h2>2. Property Requirement</h2>
+    <label for="type">Property Type <span class="required">*</span></label>
+    <select id="type" name="type" required>
+      <option value="">Select property type</option><option>House / Kothi</option><option>Residential Plot</option><option>Commercial Shop</option><option>Commercial Property</option><option>Agricultural Land</option><option>Other</option>
+    </select>
+    <label for="area">Preferred Area / Location <span class="required">*</span></label>
+    <input id="area" name="area" required placeholder="e.g. Abohar Road, Kotkapura Road, PUDA Colony">
+    <label for="otherArea">Other preferred areas (if any)</label>
+    <input id="otherArea" name="otherArea" placeholder="Any nearby/locality preference">
+    <div class="grid">
+      <div>
+        <label for="size">Required Size</label>
+        <input id="size" name="size" placeholder="e.g. 3 marla, 100 gaj">
+      </div>
+      <div>
+        <label for="facing">Facing / Floor preference</label>
+        <input id="facing" name="facing" placeholder="Optional">
+      </div>
+    </div>
+
+    <h2>3. Budget &amp; Payment Details</h2>
+    <label for="budget">Total Property Budget (₹) <span class="required">*</span></label>
+    <input id="budget" name="budget" required placeholder="e.g. 2500000" inputmode="numeric">
+    <div class="grid">
+      <div>
+        <label for="savings">Own Savings / Available Payment (₹) <span class="required">*</span></label>
+        <input id="savings" name="savings" required placeholder="e.g. 1000000" inputmode="numeric">
+      </div>
+      <div>
+        <label for="loan">Bank Loan Required (₹)</label>
+        <input id="loan" name="loan" placeholder="e.g. 1500000" inputmode="numeric">
+      </div>
+    </div>
+    <label for="payment">Payment Plan</label>
+    <select id="payment" name="payment"><option>Own funds only</option><option>Bank loan</option><option>Own funds + bank loan</option><option>Not decided yet</option></select>
+    <label for="approval">Loan Status</label>
+    <select id="approval" name="approval"><option>Not applied yet</option><option>Applied - under process</option><option>Pre-approved / Sanctioned</option><option>Need help understanding loan eligibility</option><option>Not applicable</option></select>
+
+    <h2>4. Purchase Timeline</h2>
+    <label for="timeline">When do you plan to purchase?</label>
+    <select id="timeline" name="timeline"><option>Immediately</option><option>Within 15 days</option><option>Within 1 month</option><option>Within 3 months</option><option>After 3 months</option><option>Just exploring</option></select>
+    <label for="visit">When can you visit a property?</label>
+    <select id="visit" name="visit"><option>Any day</option><option>Weekdays</option><option>Saturday / Sunday</option><option>After discussion</option></select>
+
+    <h2>5. Additional Requirements</h2>
+    <label for="details">Other details / Must-have features</label>
+    <textarea id="details" name="details" placeholder="e.g. loan-friendly property, near main road, ready to move, parking, registry/document preference"></textarea>
+
+    <button type="submit">Submit &amp; Send on WhatsApp</button>
+  </form>
+  <p class="note">Your answers are placed into a WhatsApp message to +91 98149 71782. Tap Send in WhatsApp to complete submission. This form does not independently store your answers.</p>
+</main>
+</div>
+<script>
+const form = document.getElementById('buyerForm');
+form.addEventListener('submit', function(event) {
+  event.preventDefault();
+  if (!form.reportValidity()) return;
+  const v = id => (document.getElementById(id).value || '').trim() || 'Not provided';
+  const message = [
+    '*NEW BUYER REQUIREMENT – HS PROPERTY HUB*',
+    '',
+    '*BUYER DETAILS*',
+    'Name: ' + v('name'),
+    'Mobile: ' + v('phone'),
+    'Preferred contact: ' + v('contact'),
+    '',
+    '*PROPERTY REQUIREMENT*',
+    'Property type: ' + v('type'),
+    'Preferred area: ' + v('area'),
+    'Other areas: ' + v('otherArea'),
+    'Required size: ' + v('size'),
+    'Facing / floor preference: ' + v('facing'),
+    '',
+    '*BUDGET & PAYMENT*',
+    'Total budget: ₹' + v('budget'),
+    'Own savings / available payment: ₹' + v('savings'),
+    'Bank loan required: ₹' + v('loan'),
+    'Payment plan: ' + v('payment'),
+    'Loan status: ' + v('approval'),
+    '',
+    '*PURCHASE PLAN*',
+    'Purchase timeline: ' + v('timeline'),
+    'Property visit: ' + v('visit'),
+    'Additional requirements: ' + v('details')
+  ].join('\n');
+  const url = 'https://wa.me/919814971782?text=' + encodeURIComponent(message);
+  window.location.href = url;
+});
+</script>
+</body>
+</html>
